@@ -1,0 +1,55 @@
+# UE4SS dumps may contain local paths and game credentials
+dump/
+CXXHeaderDump/
+UE4SS_ObjectDump.txt
+UE4SS-settings.ini
+UE4SS.log*
+*.jmap
+*.jmap.*
+*.dmp
+*.mdmp
+
+# Local dependencies and release packages
+deps/
+artifacts/
+*.zip
+*.7z
+*.dll
+*.exe
+
+# Local game state and compiled panels
+/mods/*/ipc/
+/mods/*/panel/
+*.sav
+
+# .NET build artifacts & local caches
+bin/
+obj/
+.dotnet/
+.appdata/
+.nuget/
+*.pdb
+*.binlog
+
+# Local environment files, credentials and signing keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.snk
+*.ppk
+id_rsa
+id_ed25519
+
+# IDE & OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+.DS_Store
+Thumbs.db
